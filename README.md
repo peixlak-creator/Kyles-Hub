@@ -8,10 +8,6 @@ else
     game:GetService("Players").LocalPlayer:Kick("Do not Support, Please wait...")
 end
 
-game.ReplicatedStorage.Remotes.SpawnFruit:FireServer("Leopard")
-game.ReplicatedStorage.Remotes.SpawnFruit:FireServer("Kitsune")
-
-
 function CheckQuest() 
     MyLevel = game:GetService("Players").LocalPlayer.Data.Level.Value
     if World1 then
